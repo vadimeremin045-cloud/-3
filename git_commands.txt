@@ -1,0 +1,10 @@
+git clone https://github.com/vadimeremin045-cloud/-3.git
+cd -3
+git checkout -b main_mysql
+
+# Скопируйте в папку репозитория файлы из архива, затем:
+npm install
+npm test
+git add .
+git commit -m "Add MySQL CRUD routes"
+git push -u origin main_mysql
